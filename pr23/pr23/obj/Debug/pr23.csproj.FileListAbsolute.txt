@@ -1,0 +1,10 @@
+C:\Users\krolm\source\repos\pr23\pr23\bin\Debug\pr23.exe.config
+C:\Users\krolm\source\repos\pr23\pr23\bin\Debug\pr23.exe
+C:\Users\krolm\source\repos\pr23\pr23\bin\Debug\pr23.pdb
+C:\Users\krolm\source\repos\pr23\pr23\obj\Debug\pr23.csproj.AssemblyReference.cache
+C:\Users\krolm\source\repos\pr23\pr23\obj\Debug\pr23.Form1.resources
+C:\Users\krolm\source\repos\pr23\pr23\obj\Debug\pr23.Properties.Resources.resources
+C:\Users\krolm\source\repos\pr23\pr23\obj\Debug\pr23.csproj.GenerateResource.cache
+C:\Users\krolm\source\repos\pr23\pr23\obj\Debug\pr23.csproj.CoreCompileInputs.cache
+C:\Users\krolm\source\repos\pr23\pr23\obj\Debug\pr23.exe
+C:\Users\krolm\source\repos\pr23\pr23\obj\Debug\pr23.pdb
